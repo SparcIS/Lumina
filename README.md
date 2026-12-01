@@ -1,4 +1,4 @@
-# Nexus Science
+# Lumina
 
 A multi-mode science platform for curious minds. Learn neuroscience, AI, physics, biology, chemistry, and more — with AI-powered explanations, spaced-repetition flashcards, and a built-in research assistant.
 
